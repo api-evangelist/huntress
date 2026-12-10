@@ -72,7 +72,7 @@ Huntress is a managed cybersecurity platform built for small and mid-sized busin
 
 Everything profiled for Huntress is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/huntress/](https://apis.io/providers/huntress/)** — or go straight to one of the APIs or properties below.
 
-### APIs (17)
+### APIs (22)
 
 - [Huntress Accounts API](https://apis.io/apis/huntress/huntress-accounts-api/) — Operations about Accounts
 - [Huntress Actor API](https://apis.io/apis/huntress/huntress-actor-api/) — Operations about Actors
@@ -91,6 +91,11 @@ Everything profiled for Huntress is published on APIs.io rather than in this rep
 - [Huntress Summary Reports API](https://apis.io/apis/huntress/huntress-summary-reports-api/) — Operations about Summary Reports
 - [Huntress Unwanted Access Rules API](https://apis.io/apis/huntress/huntress-unwanted-access-rules-api/) — Operations about Unwanted Access Rules
 - [Huntress Users API](https://apis.io/apis/huntress/huntress-users-api/) — Operations about Users
+- [Huntress PDF Reports API](https://apis.io/apis/huntress/huntress-pdf-reports-api/) — Operations about PDF Reports
+- [Huntress Posture Assessments API](https://apis.io/apis/huntress/huntress-posture-assessments-api/) — Operations about Posture Assessments
+- [Huntress Remote Access API](https://apis.io/apis/huntress/huntress-remote-access-api/) — Our SOC monitors some third-party remote access tool activity (like ScreenConnect) in the background for suspicious signals.
+- [Huntress Security Controls API](https://apis.io/apis/huntress/huntress-security-controls-api/) — Operations about Security Controls
+- [Huntress Trials API](https://apis.io/apis/huntress/huntress-trials-api/) — Operations about Trials
 
 ### Published properties
 
@@ -113,6 +118,43 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Huntress Agentic Access](https://apis.io/agentic-access/huntress/huntress-agentic-access/)
+
+#### JSON Schema (35)
+
+The data models the API reads and writes.
+
+- [Account](https://apis.io/schemas/huntress/huntress-account/)
+- [AccountCreationParameters](https://apis.io/schemas/huntress/huntress-account-creation-parameters/)
+- [Actor](https://apis.io/schemas/huntress/huntress-actor/)
+- [Agent](https://apis.io/schemas/huntress/huntress-agent/)
+- [Escalation](https://apis.io/schemas/huntress/huntress-escalation/)
+- [EscalationResolution](https://apis.io/schemas/huntress/huntress-escalation-resolution/)
+- [EscalationResolutionParameters](https://apis.io/schemas/huntress/huntress-escalation-resolution-parameters/)
+- [EscalationWithEntities](https://apis.io/schemas/huntress/huntress-escalation-with-entities/)
+- [ExternalPort](https://apis.io/schemas/huntress/huntress-external-port/)
+- [Identity](https://apis.io/schemas/huntress/huntress-identity/)
+- [IncidentReport](https://apis.io/schemas/huntress/huntress-incident-report/)
+- [Invoice](https://apis.io/schemas/huntress/huntress-invoice/)
+- [IsolateAgent](https://apis.io/schemas/huntress/huntress-isolate-agent/)
+- [KnownVpn](https://apis.io/schemas/huntress/huntress-known-vpn/)
+- [MemberInvitation](https://apis.io/schemas/huntress/huntress-member-invitation/)
+- [Membership](https://apis.io/schemas/huntress/huntress-membership/)
+- [MembershipCreationParameters](https://apis.io/schemas/huntress/huntress-membership-creation-parameters/)
+- [MembershipUpdateParameters](https://apis.io/schemas/huntress/huntress-membership-update-parameters/)
+- [Organization](https://apis.io/schemas/huntress/huntress-organization/)
+- [OrganizationCreationParameters](https://apis.io/schemas/huntress/huntress-organization-creation-parameters/)
+- [OrganizationUpdateParameters](https://apis.io/schemas/huntress/huntress-organization-update-parameters/)
+- [OrganizationWithActualProductUsages](https://apis.io/schemas/huntress/huntress-organization-with-actual-product-usages/)
+- [Pagination](https://apis.io/schemas/huntress/huntress-pagination/)
+- [PlatformAction](https://apis.io/schemas/huntress/huntress-platform-action/)
+- [PlatformActionWithEntities](https://apis.io/schemas/huntress/huntress-platform-action-with-entities/)
+- …and 10 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Huntress Context](https://apis.io/jsonld/huntress/huntress-context/)
 
 #### Collections (18)
 
@@ -137,11 +179,34 @@ Postman and Open Collection request collections.
 - [Huntress API Reference Accounts Users API](https://apis.io/collections/huntress/open-huntress-users-api/)
 - [Huntress Webhooks](https://apis.io/collections/huntress/open-huntress-webhooks/)
 
-#### Overlays (1)
+#### Overlays (18)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Huntress Accounts Api Phrasing Overlay](https://apis.io/overlays/huntress/huntress-accounts-api-phrasing-overlay/)
+- [Huntress Actor Api Phrasing Overlay](https://apis.io/overlays/huntress/huntress-actor-api-phrasing-overlay/)
+- [Huntress Agents Api Phrasing Overlay](https://apis.io/overlays/huntress/huntress-agents-api-phrasing-overlay/)
+- [Huntress Escalations Api Phrasing Overlay](https://apis.io/overlays/huntress/huntress-escalations-api-phrasing-overlay/)
+- [Huntress External Recon Api Phrasing Overlay](https://apis.io/overlays/huntress/huntress-external-recon-api-phrasing-overlay/)
+- [Huntress Identities Api Phrasing Overlay](https://apis.io/overlays/huntress/huntress-identities-api-phrasing-overlay/)
+- [Huntress Incident Reports Api Phrasing Overlay](https://apis.io/overlays/huntress/huntress-incident-reports-api-phrasing-overlay/)
+- [Huntress Invoices Api Phrasing Overlay](https://apis.io/overlays/huntress/huntress-invoices-api-phrasing-overlay/)
+- [Huntress Known Vpns Api Phrasing Overlay](https://apis.io/overlays/huntress/huntress-known-vpns-api-phrasing-overlay/)
+- [Huntress Organizations Api Phrasing Overlay](https://apis.io/overlays/huntress/huntress-organizations-api-phrasing-overlay/)
+- [Huntress Platform Actions Api Phrasing Overlay](https://apis.io/overlays/huntress/huntress-platform-actions-api-phrasing-overlay/)
+- [Huntress Reseller Api Phrasing Overlay](https://apis.io/overlays/huntress/huntress-reseller-api-phrasing-overlay/)
 - [Huntress Rest Overlay](https://apis.io/overlays/huntress/huntress-rest-overlay/)
+- [Huntress Siem Api Phrasing Overlay](https://apis.io/overlays/huntress/huntress-siem-api-phrasing-overlay/)
+- [Huntress Signals Api Phrasing Overlay](https://apis.io/overlays/huntress/huntress-signals-api-phrasing-overlay/)
+- [Huntress Summary Reports Api Phrasing Overlay](https://apis.io/overlays/huntress/huntress-summary-reports-api-phrasing-overlay/)
+- [Huntress Unwanted Access Rules Api Phrasing Overlay](https://apis.io/overlays/huntress/huntress-unwanted-access-rules-api-phrasing-overlay/)
+- [Huntress Users Api Phrasing Overlay](https://apis.io/overlays/huntress/huntress-users-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Huntress API Rules](https://apis.io/rules/huntress/huntress-rules/)
 
 #### Security (4)
 
@@ -157,6 +222,19 @@ Authentication, trust centre, and vulnerability disclosure.
 The permissions the API asks for.
 
 - [Huntress Scopes](https://apis.io/scopes/huntress/huntress-scopes/)
+
+#### Plans and pricing (2)
+
+Published plans, tiers and prices.
+
+- [Huntress Plans Pricing](https://apis.io/plans/huntress/huntress-plans-pricing/)
+- [Huntress Price Estimates](https://apis.io/plans/huntress/huntress-price-estimates/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Huntress Finops](https://apis.io/finops/huntress/huntress-finops/)
 
 ## Where to find this API
 
@@ -178,18 +256,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 54.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 65.4** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 60.2 |
-| Contract governance | 4.5 |
-| Operational transparency | 44.7 |
+| Contract quality | 72.9 |
+| Contract governance | 18.2 |
+| Operational transparency | 42.9 |
 | Developer ergonomics | 47.0 |
-| Access clarity | 60.5 |
+| Access clarity | 93.6 |
 
-**Agent readiness 56.5** — agent-ready (gated down from agent-native)
+**Agent readiness 57.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -200,9 +278,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -214,6 +292,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 45.1** — Horizontal (data, software, accessibility, platform)
 
