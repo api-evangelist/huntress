@@ -119,7 +119,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Huntress Agentic Access](https://apis.io/agentic-access/huntress/huntress-agentic-access/)
 
-#### JSON Schema (35)
+#### JSON Schema (40)
 
 The data models the API reads and writes.
 
@@ -127,6 +127,7 @@ The data models the API reads and writes.
 - [AccountCreationParameters](https://apis.io/schemas/huntress/huntress-account-creation-parameters/)
 - [Actor](https://apis.io/schemas/huntress/huntress-actor/)
 - [Agent](https://apis.io/schemas/huntress/huntress-agent/)
+- [Connection](https://apis.io/schemas/huntress/huntress-connection/)
 - [Escalation](https://apis.io/schemas/huntress/huntress-escalation/)
 - [EscalationResolution](https://apis.io/schemas/huntress/huntress-escalation-resolution/)
 - [EscalationResolutionParameters](https://apis.io/schemas/huntress/huntress-escalation-resolution-parameters/)
@@ -146,9 +147,8 @@ The data models the API reads and writes.
 - [OrganizationUpdateParameters](https://apis.io/schemas/huntress/huntress-organization-update-parameters/)
 - [OrganizationWithActualProductUsages](https://apis.io/schemas/huntress/huntress-organization-with-actual-product-usages/)
 - [Pagination](https://apis.io/schemas/huntress/huntress-pagination/)
-- [PlatformAction](https://apis.io/schemas/huntress/huntress-platform-action/)
-- [PlatformActionWithEntities](https://apis.io/schemas/huntress/huntress-platform-action-with-entities/)
-- …and 10 more published on APIs.io
+- [PdfReport](https://apis.io/schemas/huntress/huntress-pdf-report/)
+- …and 15 more published on APIs.io
 
 #### JSON-LD (1)
 
